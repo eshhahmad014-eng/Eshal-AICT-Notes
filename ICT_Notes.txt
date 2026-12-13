@@ -3,13 +3,15 @@ ICT Class Notes
 1. Cloud Computing:
 
 Cloud computing means using servers on the internet to store data and run services, instead of depending only on our own device.
-
+Example: Google Drive, Gmail, Google Docs
 
 2. Computer Networks: 
 
 A computer network is a group of connected devices that share data and resources, such as files, printers and an internet connection.
+Example: School computer lab, Wi-Fi at homes, school
 
 
 3. Operating System: 
 
 An operating system is the main system software that manages the computer's hardware and lets us run other programs.
+Example: Windows, macOS , Linux
